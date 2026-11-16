@@ -1,6 +1,6 @@
 {
   "source": "https://ctftime.org/team/356365",
-  "fetchedAt": "2026-11-09T11:59:16.046Z",
+  "fetchedAt": "2026-11-16T11:57:13.156Z",
   "team": {
     "id": 356365,
     "name": "Flaggers United",
@@ -17,12 +17,32 @@
   "rating": [
     {
       "year": 2026,
-      "ratingPlace": 323,
+      "ratingPlace": 327,
       "countryPlace": 32,
       "points": 214.54
     }
   ],
   "events": [
+    {
+      "id": 3331,
+      "title": "PINK+ CTF 2026",
+      "year": 2026,
+      "date": "2026-11-06",
+      "place": 533,
+      "totalTeams": 589,
+      "points": 25,
+      "url": "https://ctftime.org/event/3331"
+    },
+    {
+      "id": 3339,
+      "title": "SpookyCTF 2026",
+      "year": 2026,
+      "date": "2026-11-06",
+      "place": 130,
+      "totalTeams": 707,
+      "points": 2950,
+      "url": "https://ctftime.org/event/3339"
+    },
     {
       "id": 3460,
       "title": "HI Cyber Con 2026 CTF",
@@ -42,6 +62,16 @@
       "totalTeams": 278,
       "points": 1200,
       "url": "https://ctftime.org/event/3207"
+    },
+    {
+      "id": 3340,
+      "title": "HITCON CTF 2026",
+      "year": 2026,
+      "date": "2026-10-23",
+      "place": 556,
+      "totalTeams": 754,
+      "points": 50,
+      "url": "https://ctftime.org/event/3340"
     },
     {
       "id": 3369,
