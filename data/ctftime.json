@@ -1,6 +1,6 @@
 {
   "source": "https://ctftime.org/team/356365",
-  "fetchedAt": "2026-11-30T14:15:59.538Z",
+  "fetchedAt": "2026-12-07T14:02:01.507Z",
   "team": {
     "id": 356365,
     "name": "Flaggers United",
@@ -17,12 +17,22 @@
   "rating": [
     {
       "year": 2026,
-      "ratingPlace": 262,
-      "countryPlace": 24,
+      "ratingPlace": 265,
+      "countryPlace": 26,
       "points": 261.74
     }
   ],
   "events": [
+    {
+      "id": 3519,
+      "title": "Human vs Machine 01",
+      "year": 2026,
+      "date": "2026-12-05",
+      "place": 205,
+      "totalTeams": 213,
+      "points": 100,
+      "url": "https://ctftime.org/event/3519"
+    },
     {
       "id": 3485,
       "title": "L3m0n CTF 2026 (Quals)",
