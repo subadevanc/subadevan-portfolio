@@ -1,6 +1,6 @@
 {
   "source": "https://ctftime.org/team/356365",
-  "fetchedAt": "2026-12-07T14:02:01.507Z",
+  "fetchedAt": "2026-12-14T19:55:10.081Z",
   "team": {
     "id": 356365,
     "name": "Flaggers United",
@@ -17,12 +17,32 @@
   "rating": [
     {
       "year": 2026,
-      "ratingPlace": 265,
-      "countryPlace": 26,
-      "points": 261.74
+      "ratingPlace": 233,
+      "countryPlace": 24,
+      "points": 294.87
     }
   ],
   "events": [
+    {
+      "id": 3367,
+      "title": "niteCTF 2026",
+      "year": 2026,
+      "date": "2026-12-11",
+      "place": 252,
+      "totalTeams": 1339,
+      "points": 550,
+      "url": "https://ctftime.org/event/3367"
+    },
+    {
+      "id": 3480,
+      "title": "bi0sCTF 2026",
+      "year": 2026,
+      "date": "2026-12-05",
+      "place": 108,
+      "totalTeams": 451,
+      "points": 1410,
+      "url": "https://ctftime.org/event/3480"
+    },
     {
       "id": 3519,
       "title": "Human vs Machine 01",
@@ -32,6 +52,16 @@
       "totalTeams": 213,
       "points": 100,
       "url": "https://ctftime.org/event/3519"
+    },
+    {
+      "id": 3518,
+      "title": "TUCTF 2026",
+      "year": 2026,
+      "date": "2026-12-04",
+      "place": 619,
+      "totalTeams": 756,
+      "points": 60,
+      "url": "https://ctftime.org/event/3518"
     },
     {
       "id": 3485,
